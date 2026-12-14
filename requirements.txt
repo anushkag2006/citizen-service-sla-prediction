@@ -1,0 +1,13 @@
+numpy
+pandas
+scipy
+scikit-learn>=1.4
+lightgbm
+shap
+matplotlib
+joblib
+nbformat
+jupyter
+python-docx
+python-pptx
+pillow
